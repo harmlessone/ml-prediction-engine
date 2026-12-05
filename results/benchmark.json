@@ -1,0 +1,31 @@
+{
+  "python": "3.13.5",
+  "sklearn": "1.8.0",
+  "seed": 42,
+  "train_rows": 455,
+  "test_rows": 114,
+  "cv_roc_auc": {
+    "logistic": 0.9958720330237357,
+    "random_forest": 0.9904540763673889,
+    "hist_gradient_boosting": 0.9932920536635705
+  },
+  "selected": "logistic",
+  "best_params": {
+    "model__C": 1
+  },
+  "holdout": {
+    "accuracy": 0.9824561403508771,
+    "f1": 0.9861111111111112,
+    "roc_auc": 0.9953703703703703,
+    "confusion_matrix": [
+      [
+        41,
+        1
+      ],
+      [
+        1,
+        71
+      ]
+    ]
+  }
+}
